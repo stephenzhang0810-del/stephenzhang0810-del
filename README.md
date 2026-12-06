@@ -2,9 +2,8 @@
 
 Business student at McMaster (DeGroote, BCom). I'm not a developer. I build tools with AI to fix slow, manual processes at work, and this is where I put them.
 
-Most of what's here started the same way: I noticed a process eating hours every week, mapped how it actually worked, and built something so nobody had to do it by hand anymore.
 
-**Background:** sports partnerships marketing at PepsiCo, finance at Ford, brand marketing at Keurig Dr Pepper, and a growth project for my family's hardware store. Joining EQ Bank's PC Mastercard team in January.
+**Background:** Marketing automation at PepsiCo, finance at Ford, brand marketing at Keurig Dr Pepper, and a growth at a small company. Joining EQ Bank's PC Mastercard team in January.
 
 ### Projects
 
